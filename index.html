@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Himal Bistro — Restaurant</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top">Himal<span>Bistro</span></a>
+
+      <button class="icon-btn" id="menuBtn" aria-label="Menu">☰</button>
+
+      <nav class="links" id="links">
+        <a href="#about">About</a>
+        <a href="#menu">Menu</a>
+        <a href="#specials">Specials</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reserve" class="btn small">Reserve</a>
+      </nav>
+
+      <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+        🛒 <span class="cart-count" id="cartCount">0</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="badge">Nepali • Indian • Fresh</p>
+        <h1>Warm flavors, made fresh every day.</h1>
+        <p class="sub">
+          Try momo, chow mein, thali sets, and house specials — made with love and spice.
+        </p>
+        <div class="hero-actions">
+          <a class="btn" href="#menu">View Menu</a>
+          <a class="btn ghost" href="#reserve">Book a Table</a>
+        </div>
+
+        <div class="info-row">
+          <div class="info">
+            <div class="info-title">Hours</div>
+            <div class="info-text">Mon–Sun: 11am–10pm</div>
+          </div>
+          <div class="info">
+            <div class="info-title">Location</div>
+            <div class="info-text">Charlotte, NC</div>
+          </div>
+          <div class="info">
+            <div class="info-title">Pickup</div>
+            <div class="info-text">Call: (000) 000-0000</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-card">
+        <div class="card">
+          <h3>Today’s Highlights</h3>
+          <ul class="highlights">
+            <li>🔥 Jhol Momo</li>
+            <li>🍛 Chicken Thali Set</li>
+            <li>🥟 Steam Momo (Veg / Chicken)</li>
+            <li>🥤 Masala Lassi</li>
+          </ul>
+          <a href="#specials" class="btn full">See Specials</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section container" id="about">
+      <div class="section-head">
+        <h2>About Us</h2>
+        <p>Cozy bistro serving Himalayan comfort food with modern vibes.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="tile">
+          <h3>Fresh Ingredients</h3>
+          <p>We cook daily and keep it simple: fresh, warm, and flavorful.</p>
+        </article>
+        <article class="tile">
+          <h3>Friendly Service</h3>
+          <p>We’re here to make you feel at home — dine in or take out.</p>
+        </article>
+        <article class="tile">
+          <h3>Spice Your Way</h3>
+          <p>Mild, medium, or hot — you choose your comfort level.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section alt" id="menu">
+      <div class="container">
+        <div class="section-head row">
+          <div>
+            <h2>Menu</h2>
+            <p>Tap a category and add items to cart.</p>
+          </div>
+
+          <div class="tabs" role="tablist" aria-label="Menu categories">
+            <button class="tab active" data-tab="veg" role="tab">Veg</button>
+            <button class="tab" data-tab="nonveg" role="tab">Non-Veg</button>
+            <button class="tab" data-tab="drinks" role="tab">Drinks</button>
+          </div>
+        </div>
+
+        <div class="menu-grid">
+          <!-- VEG -->
+          <div class="menu-panel show" id="veg" role="tabpanel">
+            <div class="menu-item" data-name="Veg Steam Momo" data-price="9.99">
+              <div>
+                <h3>Veg Steam Momo</h3>
+                <p>Cabbage, carrots, spices, house achar.</p>
+              </div>
+              <div class="right">
+                <div class="price">$9.99</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+
+            <div class="menu-item" data-name="Paneer Chili" data-price="12.50">
+              <div>
+                <h3>Paneer Chili</h3>
+                <p>Indo-Chinese style, mild sweet heat.</p>
+              </div>
+              <div class="right">
+                <div class="price">$12.50</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+
+            <div class="menu-item" data-name="Veg Chow Mein" data-price="11.00">
+              <div>
+                <h3>Veg Chow Mein</h3>
+                <p>Wok noodles, veggies, soy-garlic flavor.</p>
+              </div>
+              <div class="right">
+                <div class="price">$11.00</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- NONVEG -->
+          <div class="menu-panel" id="nonveg" role="tabpanel">
+            <div class="menu-item" data-name="Chicken Steam Momo" data-price="10.99">
+              <div>
+                <h3>Chicken Steam Momo</h3>
+                <p>Juicy chicken filling, spicy achar.</p>
+              </div>
+              <div class="right">
+                <div class="price">$10.99</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+
+            <div class="menu-item" data-name="Chicken Thali Set" data-price="15.99">
+              <div>
+                <h3>Chicken Thali Set</h3>
+                <p>Rice, curry, lentils, achar, salad, dessert.</p>
+              </div>
+              <div class="right">
+                <div class="price">$15.99</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+
+            <div class="menu-item" data-name="Buff Jhol Momo" data-price="13.99">
+              <div>
+                <h3>Buff Jhol Momo</h3>
+                <p>Momos in warm sesame-tomato soup.</p>
+              </div>
+              <div class="right">
+                <div class="price">$13.99</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- DRINKS -->
+          <div class="menu-panel" id="drinks" role="tabpanel">
+            <div class="menu-item" data-name="Masala Lassi" data-price="5.50">
+              <div>
+                <h3>Masala Lassi</h3>
+                <p>Cooling yogurt drink with spice touch.</p>
+              </div>
+              <div class="right">
+                <div class="price">$5.50</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+
+            <div class="menu-item" data-name="Chai" data-price="3.50">
+              <div>
+                <h3>Chai</h3>
+                <p>Milk tea with cardamom & ginger.</p>
+              </div>
+              <div class="right">
+                <div class="price">$3.50</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+
+            <div class="menu-item" data-name="Mango Juice" data-price="4.50">
+              <div>
+                <h3>Mango Juice</h3>
+                <p>Sweet and refreshing.</p>
+              </div>
+              <div class="right">
+                <div class="price">$4.50</div>
+                <button class="btn small add">Add</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Specials -->
+    <section class="section container" id="specials">
+      <div class="section-head">
+        <h2>Chef Specials</h2>
+        <p>Best sellers that people come back for.</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="special card">
+          <div class="special-badge">Popular</div>
+          <h3>Jhol Momo</h3>
+          <p>Steamed momos served in warm, spicy soup.</p>
+        </article>
+        <article class="special card">
+          <div class="special-badge">New</div>
+          <h3>Himal Thali</h3>
+          <p>Perfect platter with curry, dal, rice, achar, salad.</p>
+        </article>
+        <article class="special card">
+          <div class="special-badge">Hot</div>
+          <h3>Chili Chicken</h3>
+          <p>Indo-Chinese classic with a crispy bite.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section alt" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <h2>Gallery</h2>
+          <p>Use these blocks as photo placeholders.</p>
+        </div>
+
+        <div class="gallery">
+          <div class="ph">Momo</div>
+          <div class="ph">Thali</div>
+          <div class="ph">Chow Mein</div>
+          <div class="ph">Lassi</div>
+          <div class="ph">Dining</div>
+          <div class="ph">Chef</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reserve -->
+    <section class="section container" id="reserve">
+      <div class="section-head">
+        <h2>Reserve a Table</h2>
+        <p>Front-end validation only (demo). Replace with your backend later.</p>
+      </div>
+
+      <div class="reserve-wrap">
+        <form class="form card" id="reserveForm" novalidate>
+          <div class="two">
+            <label>
+              Name
+              <input id="rName" type="text" placeholder="Your name" />
+              <small class="err" id="rNameErr"></small>
+            </label>
+
+            <label>
+              Phone
+              <input id="rPhone" type="tel" placeholder="(000) 000-0000" />
+              <small class="err" id="rPhoneErr"></small>
+            </label>
+          </div>
+
+          <div class="two">
+            <label>
+              Date
+              <input id="rDate" type="date" />
+              <small class="err" id="rDateErr"></small>
+            </label>
+
+            <label>
+              Guests
+              <select id="rGuests">
+                <option value="">Select</option>
+                <option>1</option><option>2</option><option>3</option>
+                <option>4</option><option>5</option><option>6+</option>
+              </select>
+              <small class="err" id="rGuestsErr"></small>
+            </label>
+          </div>
+
+          <label>
+            Note (optional)
+            <textarea id="rNote" rows="4" placeholder="Any requests? (spice level, allergy, etc.)"></textarea>
+          </label>
+
+          <button class="btn full" type="submit">Confirm Reservation</button>
+          <p class="ok" id="rOk"></p>
+        </form>
+
+        <div class="side card">
+          <h3>Visit Us</h3>
+          <p class="muted">Add your address here. You can also embed Google Maps later.</p>
+          <div class="line"></div>
+          <p><strong>Phone:</strong> (000) 000-0000</p>
+          <p><strong>Hours:</strong> 11am – 10pm</p>
+          <p><strong>Pickup:</strong> Available</p>
+          <a class="btn ghost full" href="#menu">Order from Menu</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <aside class="cart" id="cart">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button class="icon-btn" id="closeCart" aria-label="Close cart">✕</button>
+    </div>
+
+    <div class="cart-items" id="cartItems">
+      <p class="muted">Cart is empty.</p>
+    </div>
+
+    <div class="cart-foot">
+      <div class="total">
+        <span>Total</span>
+        <strong id="cartTotal">$0.00</strong>
+      </div>
+      <button class="btn full" id="checkoutBtn">Checkout (Demo)</button>
+      <button class="btn ghost full" id="clearBtn">Clear Cart</button>
+    </div>
+  </aside>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> Himal Bistro</p>
+      <a href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
